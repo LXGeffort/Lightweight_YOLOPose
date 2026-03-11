@@ -1,0 +1,11 @@
+#train: D:/Python/Python_code/yolov7-pose/data/mydata/train.txt
+#val: D:/Python/Python_code/yolov7-pose/data/mydata/val.txt
+#test: D:/Python/Python_code/yolov7-pose/data/mydata/test.txt
+train: data/mydata/train.txt
+val: data/mydata/val.txt
+test: data/mydata/test.txt
+# number of classes
+nc: 3
+#nc: 2
+names: ['person', 'drowning', 'normal']
+#names: ['normal', 'drowning']
